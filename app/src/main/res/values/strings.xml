@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">GymApp</string>
+    <array name="days">
+        <item>Montag</item>
+        <item>Dienstag</item>
+        <item>Mittwoch</item>
+        <item>Donnerstag</item>
+        <item>Samstag</item>
+        <item>Sonntag</item>
+    </array>
+</resources>
